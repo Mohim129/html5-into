@@ -1,0 +1,24 @@
+h1 {
+    text-align: center;
+
+}
+.header{
+    background-color: rgb(175, 175, 229);
+    margin-top: 0px;
+    width: auto;
+}
+.blog{
+    padding: 5%;
+    border: 50px;
+    border-color: red;
+    margin: 0%;
+}
+.blog-title{
+    padding: 0% 1% 0%;
+    background: lightgrey;
+}
+
+form .basic-info label{
+    display:block;
+    margin-top: 15px;
+}
